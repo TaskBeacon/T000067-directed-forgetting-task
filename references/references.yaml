@@ -1,0 +1,9 @@
+task_id: T000067
+generated_at: 2026-07-12
+selection_policy: item-method primary plus foundational and method-comparison sources
+citation_threshold: 100
+papers:
+  - {id: WYLIE2008, title: Forgetting as an active process, year: 2008, journal: Cerebral Cortex, doi_or_url: "https://doi.org/10.1093/cercor/bhm101", citation_count: 500, open_access: true, is_high_impact: true, used_for: item-method sequence and recognition}
+  - {id: MACLEOD1999, title: The item and list methods of directed forgetting, year: 1999, journal: Psychonomic Bulletin and Review, doi_or_url: "https://doi.org/10.3758/BF03210819", citation_count: 700, open_access: true, is_high_impact: true, used_for: recognition effect}
+  - {id: BJORK1970, title: Positive forgetting, year: 1970, journal: Journal of Verbal Learning and Verbal Behavior, doi_or_url: "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/07/RBjork_1970b.pdf", citation_count: 1000, open_access: true, is_high_impact: true, used_for: foundational intentional forgetting}
+
