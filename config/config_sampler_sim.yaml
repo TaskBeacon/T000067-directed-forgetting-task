@@ -13,7 +13,7 @@ stimuli:
   good_bye: {type: text, font: Arial, text: "Remember {remember}; Forget {forget}; Effect {effect}; False alarms {false_alarm}. Press SPACE.", color: white, height: 0.72, pos: [0, 0]}
 triggers:
   map: {experiment_start: 1, block_start: 10, fixation: 20, study_word: 21, cue_remember: 30, cue_forget: 31, recognition_old: 40, recognition_new: 41, old_response: 50, new_response: 51, recognition_timeout: 52, block_end: 90, experiment_end: 99}
-  driver: {type: serial_url, url: "loop://", baudrate: 115200, timeout: 1}
+  driver: {type: mock, print_codes: true}
   policy: {strict: false}
   timing: {post_delay_s: 0.001}
 sim: {output_dir: outputs/sim_sampler, seed: 67167, participant_id: sim002, session_id: sub-sim002_task-directed-forgetting_seed67167, log_path: outputs/sim_sampler/sub-sim002_task-directed-forgetting_seed67167_sim_events.jsonl, policy: warn, default_rt_s: 0.02, clamp_rt: true, enable_scaling: true, timing_scale: 0.1, min_frames: 1, responder: {type: responders.task_sampler:TaskSamplerResponder, kwargs: {continue_key: space, remember_hit_rate: 0.9, forget_hit_rate: 0.65, correct_rejection_rate: 0.85, rt_s: 0.02}}}
