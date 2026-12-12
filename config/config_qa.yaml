@@ -10,11 +10,11 @@ stimuli:
   cue_remember: {type: text, font: Arial, text: REMEMBER THIS WORD, color: "#2ec4b6", height: 1.1, pos: [0, 0]}
   cue_forget: {type: text, font: Arial, text: FORGET THIS WORD, color: "#ff6b4a", height: 1.1, pos: [0, 0]}
   test_instruction: {type: text, font: Arial, text: "Judge all words. F = OLD; J = NEW. Press SPACE.", color: white, height: 0.75, pos: [0, 0]}
-  good_bye: {type: text, font: Arial, text: "Remember {remember}; Forget {forget}; Effect {effect}; False alarms {false_alarm}. Press SPACE.", color: white, height: 0.72, pos: [0, 0]}
+  good_bye: {type: text, font: Arial, text: "Remember {remember}; Forget {forget}; Effect {effect}; False alarms {false_alarm}.\nNo response {timeouts}. Press SPACE.", color: white, height: 0.72, pos: [0, 0]}
 triggers:
   map: {experiment_start: 1, block_start: 10, fixation: 20, study_word: 21, cue_remember: 30, cue_forget: 31, recognition_old: 40, recognition_new: 41, old_response: 50, new_response: 51, recognition_timeout: 52, block_end: 90, experiment_end: 99}
   driver: {type: mock, print_codes: true}
   policy: {strict: false}
   timing: {post_delay_s: 0.001}
-qa: {output_dir: outputs/qa, enable_scaling: true, timing_scale: 0.1, min_frames: 1, strict: false, max_wait_s: 25.0, acceptance_criteria: {required_columns: [trial_id, phase, item_id, word, memory_cue, is_old, correct_key, response_key, response_rt, correct, outcome], triggers_required: true}}
+qa: {output_dir: outputs/qa, enable_scaling: true, timing_scale: 0.1, min_frames: 1, strict: false, max_wait_s: 25.0, acceptance_criteria: {required_columns: [subject_id, run_mode, plan_seed, timed_out, trial_id, phase, item_id, word, memory_cue, is_old, correct_key, response_key, response_rt, correct, outcome], triggers_required: true}}
 responder: {type: responders.task_sampler:TaskSamplerResponder, kwargs: {continue_key: space, remember_hit_rate: 1.0, forget_hit_rate: 0.7, correct_rejection_rate: 0.9, rt_s: 0.01}}
